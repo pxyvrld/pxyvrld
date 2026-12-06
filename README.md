@@ -30,7 +30,7 @@
 
 ### 🎓 Currently working on:
 
-🛒 **GroupBuy Platform** – A full-stack web application for group purchases.  
+🛒 **GroupBuy ** – A full-stack web application for group purchases.  
 Building a modern platform that connects buyers for better deals. Focusing on responsive design, user experience, and backend integration using Spring Boot and React.
 
 ---
